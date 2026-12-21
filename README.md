@@ -13,6 +13,12 @@ network access, no ML service.
 
 ---
 
+## 📸 Preview
+
+![log-anomaly-detector terminal preview](docs/preview-terminal.png)
+
+<sub>Keluaran nyata dari <code>python -m logdet analyze examples/access.log --window 30 --threshold 3</code>.</sub>
+
 ## Features
 
 - **Format auto-detection** - Apache/Nginx combined & common logs (including
