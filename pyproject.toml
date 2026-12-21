@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-anomaly-detector"
+version = "1.0.0"
+description = "Dependency-free CLI that parses web/server logs and reports anomalies (rolling z-score, IQR, bursts)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Arfan Jordan Nalole" }]
+keywords = ["logs", "anomaly-detection", "observability", "cli", "devops"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: System :: Logging",
+    "Topic :: System :: Monitoring",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/EruZerion/log-anomaly-detector"
+Issues = "https://github.com/EruZerion/log-anomaly-detector/issues"
+
+[project.scripts]
+logdet = "logdet.cli:main"
+
+[tool.setuptools]
+packages = ["logdet"]
